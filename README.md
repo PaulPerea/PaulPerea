@@ -10,8 +10,8 @@
 
 <!-- Profile badges -->
 ![Profile Views](https://komarev.com/ghpvc/?username=NMJean&style=for-the-badge&color=0ea5e9&labelColor=0d1117)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-Contact-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:tu@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/jean-paul-perea-camacho-7a8629217/)
+[![Email](https://img.shields.io/badge/Email-Contact-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:pc474933@gmail.com)
 
 </div>
 
@@ -136,22 +136,50 @@ currently:
 </div>
 
 ---
-
-## 📊 GitHub Stats
-
+## 📊 My Numbers
+ 
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=NMJean&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=1e293b&title_color=0ea5e9&icon_color=0ea5e9&text_color=94a3b8&hide_border=false&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NMJean&layout=compact&theme=github_dark&bg_color=0d1117&border_color=1e293b&title_color=0ea5e9&text_color=94a3b8&hide_border=false&langs_count=8"/>
-
+<table border="0" cellspacing="0" cellpadding="20">
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Experience-5%2B%20Years-0ea5e9?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0d1117"/>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Backend_Projects-20%2B-0ea5e9?style=for-the-badge&logo=spring&logoColor=white&labelColor=0d1117"/>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Cloud_Providers-4-0ea5e9?style=for-the-badge&logo=microsoftazure&logoColor=white&labelColor=0d1117"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Microservices_Built-15%2B-0ea5e9?style=for-the-badge&logo=apachekafka&logoColor=white&labelColor=0d1117"/>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Companies-5%2B-0ea5e9?style=for-the-badge&logo=building&logoColor=white&labelColor=0d1117"/>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/APIs_Designed-30%2B-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0d1117"/>
+    </td>
+  </tr>
+</table>
+</div>
+<br/>
+<!-- Lenguajes principales como badges visuales -->
+<div align="center">
+**🧠 Primary Languages & Tools**
+ 
+![Java](https://img.shields.io/badge/Java-Expert-ED8B00?style=flat-square&logo=openjdk&logoColor=white&labelColor=1a1f2e)
+![Quarkus](https://img.shields.io/badge/Quarkus-Advanced-4695EB?style=flat-square&logo=quarkus&logoColor=white&labelColor=1a1f2e)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Expert-6DB33F?style=flat-square&logo=springboot&logoColor=white&labelColor=1a1f2e)
+![Kafka](https://img.shields.io/badge/Kafka-Advanced-231F20?style=flat-square&logo=apachekafka&logoColor=white&labelColor=1a1f2e)
+![Azure](https://img.shields.io/badge/Azure-Advanced-0078D4?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=1a1f2e)
+![Docker](https://img.shields.io/badge/Docker-Advanced-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=1a1f2e)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Intermediate-326CE5?style=flat-square&logo=kubernetes&logoColor=white&labelColor=1a1f2e)
+![React](https://img.shields.io/badge/React-Intermediate-61DAFB?style=flat-square&logo=react&logoColor=white&labelColor=1a1f2e)
+ 
 </div>
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=NMJean&theme=dark&background=0d1117&border=1e293b&ring=0ea5e9&fire=0ea5e9&currStreakLabel=94a3b8&sideLabels=94a3b8&dates=64748b&stroke=0000)](https://git.io/streak-stats)
-
-</div>
 
 ---
 
@@ -170,9 +198,9 @@ currently:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jean_Paul_Perea-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
-[![GitHub](https://img.shields.io/badge/GitHub-NMJean-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NMJean)
-[![Email](https://img.shields.io/badge/Email-tu@email.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jean_Paul_Perea-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jean-paul-perea-camacho-7a8629217/)
+[![GitHub](https://img.shields.io/badge/GitHub-NMJean-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PaulPerea)
+[![Email](https://img.shields.io/badge/Email-pc474933@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pc474933@gmail.com)
 
 </div>
 
