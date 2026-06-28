@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Banner -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0ea5e9&height=220&section=header&text=Jean%20Paul%20Perea&fontSize=52&fontColor=e2e8f0&fontAlignY=38&desc=Senior%20Backend%20Developer%20%7C%20Cloud%20Architect&descAlignY=58&descSize=18&descColor=94a3b8&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0ea5e9&height=220&section=header&text=Jean%20Paul%20Perea&fontSize=52&fontColor=e2e8f0&fontAlignY=38&desc=Senior%20Backend%20Developer%20%7C%20Solution%20Architect&descAlignY=58&descSize=18&descColor=94a3b8&animation=fadeIn)
 
 <!-- Typing animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Backend+Engineer+%7C+5%2B+years+of+experience;Microservices+%26+Distributed+Systems;Java+%7C+Quarkus+%7C+Spring+Boot;Azure+%7C+GCP+%7C+AWS+%7C+Cloudflare;Hexagonal+Architecture+%26+DDD)](https://git.io/typing-svg)
